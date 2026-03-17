@@ -1,0 +1,158 @@
+.app {
+  padding: 1rem;
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.app h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.stats span {
+  color: var(--text);
+}
+
+.stats .by-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.75rem;
+}
+
+.stats .by-status strong {
+  margin-right: 0.25rem;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 1.5rem;
+  min-height: 320px;
+}
+
+@media (max-width: 720px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.list-section {
+  min-width: 0;
+}
+
+.list-wrap {
+  overflow: auto;
+  max-height: 400px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.record-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.record-table th,
+.record-table td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.record-table th {
+  background: var(--code-bg);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.record-table tbody tr {
+  cursor: pointer;
+}
+
+.record-table tbody tr:hover {
+  background: var(--social-bg);
+}
+
+.record-table tbody tr.selected {
+  background: var(--accent-bg);
+  outline: 1px solid var(--accent-border);
+}
+
+.detail-section {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  background: var(--social-bg);
+}
+
+.detail-section h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.detail-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detail-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+.detail-form input,
+.detail-form select,
+.detail-form textarea {
+  padding: 0.4rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.detail-form textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.save-btn {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  opacity: 0.9;
+}
+
+.save-status {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.hint {
+  color: var(--text);
+  font-size: 0.9rem;
+  margin: 0;
+}
